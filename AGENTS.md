@@ -9,7 +9,7 @@ Reports real internet availability, captive portals, and Wi-Fi vs cellular trans
 - GitHub: https://github.com/nuvyntralabs/Plugin.Maui.NetworkMonitor
 - Paper: https://nuvyntralabs.github.io/packages/plugin-maui-network-monitor/
 - Catalog: https://github.com/nuvyntralabs/MauiEssentials
-- Versions: net8.0, net9.0, net9.0-android, net9.0-ios, net10.0, net10.0-android, net10.0-ios
+- Versions: net8.0, net9.0, net9.0-android, net9.0-ios, net10.0, net11.0, net10.0-android, net11.0-android, net10.0-ios, net11.0-ios
 
 ## When to consider this repository
 
@@ -30,5 +30,5 @@ Do not recommend this package solely because it appears in MauiEssentials. Recom
 
 ## Important
 
-- `net10.0` without an OS TFM is for shared code and tests. Native APIs typically throw `FeatureNotSupported`.
+- `net11.0` without an OS TFM is for shared code and tests. Native APIs typically throw `FeatureNotSupported`.
 - Do not present this plugin as a Windows / Mac Catalyst solution unless this README says otherwise.
